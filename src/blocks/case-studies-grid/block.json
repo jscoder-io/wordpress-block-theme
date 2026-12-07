@@ -1,0 +1,43 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "aksara-global/case-studies-grid",
+	"version": "1.0.0",
+	"title": "Aksara Case Studies Grid",
+	"category": "aksara-global",
+	"icon": "analytics",
+	"description": "Menampilkan studi kasus portofolio (CPT ag_portfolio) secara dinamis dengan filter sektor industri berbasis WordPress Interactivity API.",
+	"textdomain": "aksara-global",
+	"attributes": {
+		"postsPerPage": {
+			"type": "number",
+			"default": 9
+		},
+		"columns": {
+			"type": "number",
+			"default": 3
+		},
+		"showFilters": {
+			"type": "boolean",
+			"default": true
+		}
+	},
+	"supports": {
+		"interactivity": true,
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": {
+			"margin": true,
+			"padding": true
+		},
+		"color": {
+			"background": true,
+			"text": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"viewScriptModule": "file:./view.js",
+	"render": "file:./render.php"
+}

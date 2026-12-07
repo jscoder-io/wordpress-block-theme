@@ -1,0 +1,28 @@
+name: Build & Release WordPress Theme ZIP
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  build-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build Theme ZIP
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          chmod +x scripts/build-zip.sh
+          ./scripts/build-zip.sh "${VERSION}"
+
+      - name: Upload ZIP to GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/aksara-global-v*.zip
+          generate_release_notes: true

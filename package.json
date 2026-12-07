@@ -1,0 +1,15 @@
+{
+	"name": "aksara-global-theme",
+	"version": "1.2.0",
+	"description": "Custom Gutenberg blocks build toolchain for Aksara Global WordPress Block Theme",
+	"private": true,
+	"scripts": {
+		"build": "wp-scripts build --experimental-modules --webpack-src-dir=src/blocks --output-path=build/blocks",
+		"start": "wp-scripts start --experimental-modules --webpack-src-dir=src/blocks --output-path=build/blocks",
+		"lint:js": "wp-scripts lint-js src/blocks",
+		"lint:css": "wp-scripts lint-style src/blocks"
+	},
+	"devDependencies": {
+		"@wordpress/scripts": "^30.0.0"
+	}
+}

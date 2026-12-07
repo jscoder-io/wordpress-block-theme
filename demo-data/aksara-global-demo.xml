@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+  xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+  <title>Aksara Global</title>
+  <link>https://aksaraglobal.co.id</link>
+  <description>Mitra Strategis Pertumbuhan Korporasi Sejak 2012</description>
+  <language>id-ID</language>
+  <wp:wxr_version>1.2</wp:wxr_version>
+
+  <wp:category><wp:term_id>10</wp:term_id><wp:category_nicename>riset-pasar</wp:category_nicename><wp:cat_name><![CDATA[Riset Pasar]]></wp:cat_name></wp:category>
+  <wp:category><wp:term_id>11</wp:term_id><wp:category_nicename>siaran-pers</wp:category_nicename><wp:cat_name><![CDATA[Siaran Pers]]></wp:cat_name></wp:category>
+  <wp:category><wp:term_id>12</wp:term_id><wp:category_nicename>tata-kelola</wp:category_nicename><wp:cat_name><![CDATA[Tata Kelola]]></wp:cat_name></wp:category>
+
+  <item>
+    <title>Beranda</title>
+    <wp:post_name>beranda</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>page</wp:post_type>
+    <content:encoded><![CDATA[<!-- wp:paragraph --><p>Halaman utama Aksara Global.</p><!-- /wp:paragraph -->]]></content:encoded>
+  </item>
+
+  <item>
+    <title>Tentang Kami</title>
+    <wp:post_name>tentang-kami</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>page</wp:post_type>
+    <content:encoded><![CDATA[<!-- wp:pattern {"slug":"aksara-global/about-section"} /--><!-- wp:pattern {"slug":"aksara-global/cta-banner"} /-->]]></content:encoded>
+  </item>
+
+  <item>
+    <title>Layanan</title>
+    <wp:post_name>layanan</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>page</wp:post_type>
+    <content:encoded><![CDATA[<!-- wp:pattern {"slug":"aksara-global/services-grid"} /--><!-- wp:pattern {"slug":"aksara-global/cta-banner"} /-->]]></content:encoded>
+  </item>
+
+  <item>
+    <title>Portofolio</title>
+    <wp:post_name>portofolio</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>page</wp:post_type>
+    <content:encoded><![CDATA[<!-- wp:pattern {"slug":"aksara-global/case-studies-grid"} /--><!-- wp:pattern {"slug":"aksara-global/cta-banner"} /-->]]></content:encoded>
+  </item>
+
+  <item>
+    <title>Wawasan</title>
+    <wp:post_name>wawasan</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>page</wp:post_type>
+    <content:encoded><![CDATA[<!-- wp:paragraph --><p>Publikasi dan riset terbaru Aksara Global.</p><!-- /wp:paragraph -->]]></content:encoded>
+  </item>
+
+  <item>
+    <title>Prospek Ekonomi Digital &amp; Investasi Infrastruktur Indonesia 2027</title>
+    <wp:post_name>prospek-ekonomi-digital-infrastruktur-2027</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>post</wp:post_type>
+    <category domain="category" nicename="riset-pasar"><![CDATA[Riset Pasar]]></category>
+    <excerpt:encoded><![CDATA[Analisis mendalam mengenai tren belanja modal korporasi dan peluang akselerasi efisiensi berbasis AI di sektor industri.]]></excerpt:encoded>
+    <content:encoded><![CDATA[<p>Belanja modal korporasi di Indonesia memasuki fase baru yang berfokus pada otomatisasi proses inti dan penguatan infrastruktur cloud domestik.</p>]]></content:encoded>
+  </item>
+</channel>
+</rss>
